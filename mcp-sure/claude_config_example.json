@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sure": {
+      "command": "node",
+      "args": ["/home/user/sure/mcp-sure/build/index.js"],
+      "env": {
+        "SURE_API_KEY": "b4aed1265f2102ac22247c2149daff844278a9538e343cefbd9facba9b0bda08",
+        "SURE_BASE_URL": "http://91.98.206.235:3000"
+      }
+    }
+  }
+}
